@@ -24,9 +24,11 @@ app.post('/register', (req, res) => {
   res.status(201).json({
     message: 'Student registered successfully!',
     student: {
-      fullName,
-      email,
-      course,
+      
+  "fullName": "Abenet Demisu",
+  "email": "abenetdemissu54@gmail.com",
+  "course": "Fullstack Web Development"
+
     },
   });
 });
